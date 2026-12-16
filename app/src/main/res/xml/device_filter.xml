@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cable UNI-T con WCH CH9325: VID 0x1A86 = 6790, PID 0xE008 = 57352 -->
+    <usb-device vendor-id="6790" product-id="57352" />
+</resources>
